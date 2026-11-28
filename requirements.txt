@@ -1,0 +1,4 @@
+gunicorn
+supabase==2.33.0
+web.py==0.62
+python-dotenv
